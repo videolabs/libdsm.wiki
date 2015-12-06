@@ -10,4 +10,6 @@ This page is here to test what servers work and what does not.
 | TimeCapsule v3/v5         | Yes       | Yes     | Yes            | Yes       | 0.1.0   |
 | Airport Express v2        | Yes       | Yes     | Yes            | Yes       | 0.1.0   |
 | Airport Extreme v2        | Yes       | Yes     | Yes            | Yes       | 0.1.0   |
+| Samba 3.6.x               | Yes       | Yes     | Yes            | Yes       | 0.1.0   |
+| Samba 4.0.x               | Yes       | Yes     | Yes            | Yes       | 0.1.0   |
 | Samba 4.1.x               | Yes       | Yes     | Yes            | Yes       | 0.1.0   |
